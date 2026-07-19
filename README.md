@@ -51,10 +51,3 @@ This repository contains a complete data science project applying Exploratory Da
 - Matplotlib, Seaborn
 - Scikit-Learn
 
-## Author
-
-Student submission for BCS 404 Project Work, Accra Technical University.
-
-## Academic Integrity
-
-This work was produced in accordance with the University's Examination Regulations on academic integrity.
