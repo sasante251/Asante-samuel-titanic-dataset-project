@@ -1,9 +1,5 @@
 # Titanic Data Science Project
 
-**Course:** BCS 404 — Introduction to Data Science with Python
-**Institution:** Accra Technical University, Department of Computer Science
-**Academic Year:** 2025/2026, Second Semester
-**Lecturer:** Dr. Joseph Dadzie
 
 ## Overview
 
